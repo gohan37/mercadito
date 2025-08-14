@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercadito de La Villa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo">Mercadito de La Villa</div>
+
+        <!-- Menú de escritorio / móvil -->
+        <nav class="nav" id="nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="pedidos.html">Pedidos</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+                <li><a href="pedidos.html" class="btn-pedido">Hacer Pedido</a></li>
+            </ul>
+        </nav>
+
+        <!-- Icono hamburguesa móvil -->
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+    </div>
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+    <div class="video-container">
+        <video src="img/verdu.mp4" autoplay muted loop></video>
+        <video src="img/carniceria.mp4" autoplay muted loop></video>
+    </div>
+    <div class="banner-content">
+        <img src="img/logo mercadito.png" alt="Logo Mercado" class="logo-banner">
+        <h1>Frescura y calidad en cada producto</h1>
+    </div>
+</section>
+
+<!-- SECCIÓN CATEGORÍAS -->
+<section class="categorias" id="categorias">
+    <h2>Nuestras Secciones</h2>
+    <div class="categorias-container">
+        <div class="categoria-card">
+            <img src="img/verduleria.jpeg" alt="Verdulería">
+            <h3>Verdulería</h3>
+            <p>Frutas y verduras frescas todos los días.</p>
+            <a href="#verduleria" class="btn-ver">Ver productos</a>
+        </div>
+        <div class="categoria-card">
+            <img src="img/almacen.jpg" alt="Almacén">
+            <h3>Almacén</h3>
+            <p>Todo lo que necesitas para tu hogar.</p>
+            <a href="#almacen" class="btn-ver">Ver productos</a>
+        </div>
+        <div class="categoria-card">
+            <img src="img/carniceria.jpg" alt="Carnicería">
+            <h3>Carnicería</h3>
+            <p>Cortes de carne de la mejor calidad.</p>
+            <a href="#carniceria" class="btn-ver">Ver productos</a>
+        </div>
+    </div>
+</section>
+
+<!-- SECCIÓN OFERTAS -->
+<section class="ofertas" id="ofertas">
+    <h2>Ofertas del día</h2>
+    <div class="ofertas-container">
+        <div class="producto-card">
+            <img src="img/Plum tomatoes.jpg" alt="Tomates">
+            <h3>Tomates</h3>
+            <p>$200 x kg</p>
+            <button class="btn-agregar" data-producto="Tomates" data-precio="200">Agregar al pedido</button>
+        </div>
+        <div class="producto-card">
+            <img src="img/galletas.jpg" alt="Galletas">
+            <h3>Galletas</h3>
+            <p>$150 x paquete</p>
+            <button class="btn-agregar" data-producto="Galletas" data-precio="150">Agregar al pedido</button>
+        </div>
+        <div class="producto-card">
+            <img src="img/molida.png" alt="Carne molida">
+            <h3>Carne molida</h3>
+            <p>$800 x kg</p>
+            <button class="btn-agregar" data-producto="Carne molida" data-precio="800">Agregar al pedido</button>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <p>&copy; 2025 Mercadito de La Villa</p>
+        <p>Dirección: Calle Ficticia 123, Ciudad</p>
+        <p>Tel: +54 351 3441563 | WhatsApp: +54 351 3441563</p>
+        <p>Síguenos en nuestras redes:</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/tu-pagina" target="_blank">
+                <img src="img/facebook.png" alt="Facebook">
+            </a>
+            <a href="https://www.instagram.com/tu-pagina" target="_blank">
+                <img src="img/instagram.png" alt="Instagram">
+            </a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

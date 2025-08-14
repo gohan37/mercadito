@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacer Pedido - Mercadito de La Villa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Hacer Pedido</h1>
+</header>
+
+<main>
+    <div class="pedido-container">
+        <form id="pedidoForm">
+
+            <h2>Datos del Cliente</h2>
+<div class="datos-cliente">
+    <label>Nombre:</label>
+    <input type="text" id="nombre" required>
+
+    <label>Dirección:</label>
+    <input type="text" id="direccion" required>
+
+    <label>WhatsApp:</label>
+    <input type="text" id="telefono" required>
+</div>
+
+            <h2>Productos</h2>
+            <div id="listaProductos"></div> <!-- Aquí se insertan los productos -->
+
+             <!-- Resumen dentro del flujo -->
+        <div id="resumenPedido" class="resumen-pedido">
+            <h3>Resumen del Pedido:</h3>
+            <ul id="listaResumen"></ul>
+        </div>
+
+        <!-- Botón dentro del formulario -->
+        <button type="submit" class="btn-pedido">Enviar por WhatsApp</button>
+           
+        </form>
+    </div>
+
+    
+
+<script src="script.js"></script>
+</body>
+</html>
